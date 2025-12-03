@@ -14,7 +14,7 @@ const Posts = () => {
   const navigate = useNavigate()
   useEffect(() => {
     dispatch(getPosts());
-  }, [posts]);
+  }, []);
  
   const handleLikePost = (postId)=>{
     const postData={
